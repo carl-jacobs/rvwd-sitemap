@@ -974,6 +974,33 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rvwd.ai/en/integrations" />
   </url>
   <url>
+    <loc>https://www.rvwd.ai/en/gdpr</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rvwd.ai/en/gdpr" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.rvwd.ai/fr/gdpr" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.rvwd.ai/nl/gdpr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rvwd.ai/en/gdpr" />
+  </url>
+  <url>
+    <loc>https://www.rvwd.ai/fr/gdpr</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rvwd.ai/en/gdpr" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.rvwd.ai/fr/gdpr" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.rvwd.ai/nl/gdpr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rvwd.ai/en/gdpr" />
+  </url>
+  <url>
+    <loc>https://www.rvwd.ai/nl/gdpr</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rvwd.ai/en/gdpr" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.rvwd.ai/fr/gdpr" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.rvwd.ai/nl/gdpr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rvwd.ai/en/gdpr" />
+  </url>
+  <url>
     <loc>https://www.rvwd.ai/en/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
