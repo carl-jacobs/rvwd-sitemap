@@ -1001,6 +1001,33 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rvwd.ai/en/gdpr" />
   </url>
   <url>
+    <loc>https://www.rvwd.ai/en/compare</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rvwd.ai/en/compare" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.rvwd.ai/fr/compare" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.rvwd.ai/nl/compare" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rvwd.ai/en/compare" />
+  </url>
+  <url>
+    <loc>https://www.rvwd.ai/fr/compare</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rvwd.ai/en/compare" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.rvwd.ai/fr/compare" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.rvwd.ai/nl/compare" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rvwd.ai/en/compare" />
+  </url>
+  <url>
+    <loc>https://www.rvwd.ai/nl/compare</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rvwd.ai/en/compare" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.rvwd.ai/fr/compare" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.rvwd.ai/nl/compare" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rvwd.ai/en/compare" />
+  </url>
+  <url>
     <loc>https://www.rvwd.ai/en/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
