@@ -596,6 +596,33 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rvwd.ai/en/for/hr-teams" />
   </url>
   <url>
+    <loc>https://www.rvwd.ai/en/for/without-hr-team</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rvwd.ai/en/for/without-hr-team" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.rvwd.ai/fr/for/without-hr-team" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.rvwd.ai/nl/for/without-hr-team" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rvwd.ai/en/for/without-hr-team" />
+  </url>
+  <url>
+    <loc>https://www.rvwd.ai/fr/for/without-hr-team</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rvwd.ai/en/for/without-hr-team" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.rvwd.ai/fr/for/without-hr-team" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.rvwd.ai/nl/for/without-hr-team" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rvwd.ai/en/for/without-hr-team" />
+  </url>
+  <url>
+    <loc>https://www.rvwd.ai/nl/for/without-hr-team</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.rvwd.ai/en/for/without-hr-team" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.rvwd.ai/fr/for/without-hr-team" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.rvwd.ai/nl/for/without-hr-team" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.rvwd.ai/en/for/without-hr-team" />
+  </url>
+  <url>
     <loc>https://www.rvwd.ai/en/for/c-level</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
